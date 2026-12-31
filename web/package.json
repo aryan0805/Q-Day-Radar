@@ -30,7 +30,7 @@
     "@types/react-dom": "19.3.0",
     "eslint": "9.39.5",
     "eslint-config-next": "16.4.5",
-    "lighthouse": "13.6.0",
+    "lighthouse": "13.9.1",
     "tailwindcss": "4.3.5",
     "typescript": "5.9.3"
   }
